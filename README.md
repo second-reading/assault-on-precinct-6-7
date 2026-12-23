@@ -32,6 +32,10 @@ Plug in two gamepads. Player 2 presses Start on the second pad to join, either o
 
 Fight through four areas: outside the nick, the front desk, the CID office and the custody suite, where Silly Sausage is waiting. Catch a goon mid 6-7 for double damage and a BUSTED bonus. Smash bins, boxes and filing cabinets for a brew or a chip barm.
 
+## Roblox edition
+
+There's also a Roblox version in [`roblox/`](roblox/). Open `roblox/AssaultOnPrecinct67.rbxlx` in Roblox Studio and press Play. See [roblox/README.md](roblox/README.md) for setup, including how to upload the 6-7 sound.
+
 ## Editing
 
 The source lives in `src/`:

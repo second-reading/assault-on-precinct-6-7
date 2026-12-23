@@ -1,0 +1,1 @@
+-- Replaces the default health regen: in this game you heal with a brew or a chip barm.

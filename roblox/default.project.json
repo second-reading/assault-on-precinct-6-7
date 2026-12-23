@@ -1,0 +1,20 @@
+{
+  "name": "AssaultOnPrecinct67",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Precinct67": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "Precinct67": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Precinct67": { "$path": "src/client" }
+      },
+      "StarterCharacterScripts": {
+        "Health": { "$path": "src/character/Health.server.luau" }
+      }
+    }
+  }
+}
